@@ -274,6 +274,28 @@
       
       
       <article class="publication-row" aria-labelledby="publication-1">
+        <div class="publication-media">
+          <a href="https://idedit-adobe.github.io/" tabindex="-1" aria-hidden="true"><img src="/assets/project/idedit.webp" alt="Source and edited clips side by side, showing two style transfers and a crown added to a dog" loading="lazy" width="200" height="140"></a>
+        </div>
+        <div class="publication-content">
+          <h3 id="publication-1"><a href="https://idedit-adobe.github.io/">IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing</a></h3>
+          <p class="authors"><strong>Yidong Huang</strong>, Subhojyoti Mukherjee, Krishna Kumar Singh, Trung Bui, Branislav Kveton, Yong Jae Lee, Mohit Bansal</p>
+          <p class="venue">arXiv preprint, 2026</p>
+          <div class="publication-links">
+            <a href="https://arxiv.org/abs/2612.25016">Paper</a>
+            <a href="https://idedit-adobe.github.io/">Project page</a>
+            <a href="https://huggingface.co/papers/2612.25016">Hugging Face</a>
+          </div>
+          <details class="publication-abstract">
+            <summary>Abstract</summary>
+            <div><p>Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations.</p>
+<p>To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial masking, monocular depth estimation, and optical flow, IDEdit provides preservation signals that remain reliable under substantial appearance transformations. Moreover, beyond evaluation, we leverage these signals to improve video editing through preservation-guided data curation and reinforcement fine-tuning (RFT), where our 4D preservation score serves as a reward alongside instruction-following feedback.</p>
+<p>Across roughly 2,000 edited videos, IDEdit achieves the highest preservation failure detection AUROC among automatic metrics (0.835 overall), while showing stronger alignment with human preservation judgments across local and global edits. At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit’s FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions. As an RFT reward, IDEdit nearly halves structure distance relative to base Kiwi-Edit (85.48 to 43.57). Human evaluators also favor the resulting edits for preservation, with a net preference margin of 35.8 percentage points over the base model.</p>
+</div>
+          </details>
+        </div>
+      </article>
+      <article class="publication-row" aria-labelledby="publication-2">
         
         <div class="publication-media">
           
@@ -284,7 +306,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-1"><a href="https://phy-motion.github.io/">PhyMotion, Structured 3D Motion Reward for Physics-Grounded Human Video Generation</a></h3>
+          <h3 id="publication-2"><a href="https://phy-motion.github.io/">PhyMotion, Structured 3D Motion Reward for Physics-Grounded Human Video Generation</a></h3>
           <p class="authors"><strong>Yidong Huang</strong><sup>*</sup>, Zun Wang<sup>*</sup>, Han Lin, Dong-Ki Kim, Shayegan Omidshafiei, Jaehong Yoon, Jaemin Cho, Yue Zhang, Mohit Bansal</p>
           <p class="venue">NeurIPS 2026</p>
           <div class="publication-links">
@@ -304,7 +326,7 @@
       
       
       
-      <article class="publication-row" aria-labelledby="publication-2">
+      <article class="publication-row" aria-labelledby="publication-3">
         
         <div class="publication-media">
           
@@ -315,7 +337,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-2"><a href="https://sketchverify.github.io/">SketchVerify, Planning with Sketch-Guided Verification for Physics-Aware Video Generation</a></h3>
+          <h3 id="publication-3"><a href="https://sketchverify.github.io/">SketchVerify, Planning with Sketch-Guided Verification for Physics-Aware Video Generation</a></h3>
           <p class="authors"><strong>Yidong Huang</strong>, Zun Wang, Han Lin, Dong-Ki Kim, Shayegan Omidshafiei, Jaehong Yoon, Yue Zhang, Mohit Bansal</p>
           <p class="venue">arXiv preprint, 2025</p>
           <div class="publication-links">
@@ -335,7 +357,7 @@
       
       
       
-      <article class="publication-row" aria-labelledby="publication-3">
+      <article class="publication-row" aria-labelledby="publication-4">
         
         <div class="publication-media">
           
@@ -346,7 +368,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-3"><a href="https://sled-group.github.io/driVLMe/">DriVLMe, Enhancing LLM-based Autonomous Driving Agents with Embodied and Social Experiences</a></h3>
+          <h3 id="publication-4"><a href="https://sled-group.github.io/driVLMe/">DriVLMe, Enhancing LLM-based Autonomous Driving Agents with Embodied and Social Experiences</a></h3>
           <p class="authors"><strong>Yidong Huang</strong>, Jacob Sansom, Ziqiao Ma, Felix Gervits, Joyce Chai</p>
           <p class="venue">IROS 2024</p>
           <div class="publication-links">
@@ -366,7 +388,7 @@
       
       
       
-      <article class="publication-row" aria-labelledby="publication-4">
+      <article class="publication-row" aria-labelledby="publication-5">
         
         <div class="publication-media">
           
@@ -377,7 +399,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-4"><a href="https://sled-group.github.io/InfEdit/">Inversion-Free Image Editing with Natural Language</a></h3>
+          <h3 id="publication-5"><a href="https://sled-group.github.io/InfEdit/">Inversion-Free Image Editing with Natural Language</a></h3>
           <p class="authors">Sihan Xu<sup>*</sup>, <strong>Yidong Huang</strong><sup>*</sup>, Jiayi Pan, Ziqiao Ma, Joyce Chai</p>
           <p class="venue">CVPR 2024</p>
           <div class="publication-links">
@@ -397,7 +419,7 @@
       
       
       
-      <article class="publication-row" aria-labelledby="publication-5">
+      <article class="publication-row" aria-labelledby="publication-6">
         
         <div class="publication-media">
           
@@ -408,7 +430,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-5"><a href="https://cyclenetweb.github.io/">CycleNet, Rethinking Cycle Consistency in Text-Guided Diffusion for Image Manipulation</a></h3>
+          <h3 id="publication-6"><a href="https://cyclenetweb.github.io/">CycleNet, Rethinking Cycle Consistency in Text-Guided Diffusion for Image Manipulation</a></h3>
           <p class="authors">Sihan Xu<sup>*</sup>, Ziqiao Ma<sup>*</sup>, <strong>Yidong Huang</strong>, Honglak Lee, Joyce Chai</p>
           <p class="venue">NeurIPS 2023</p>
           <div class="publication-links">
@@ -428,7 +450,7 @@
       
       
       
-      <article class="publication-row" aria-labelledby="publication-6">
+      <article class="publication-row" aria-labelledby="publication-7">
         
         <div class="publication-media">
           
@@ -439,7 +461,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-6"><a href="https://arxiv.org/abs/2210.12511">DOROTHIE, Spoken Dialogue for Handling Unexpected Situations in Interactive Autonomous Driving Agents</a></h3>
+          <h3 id="publication-7"><a href="https://arxiv.org/abs/2210.12511">DOROTHIE, Spoken Dialogue for Handling Unexpected Situations in Interactive Autonomous Driving Agents</a></h3>
           <p class="authors">Ziqiao Ma<sup>*</sup>, Benjamin VanDerPloeg<sup>*</sup>, Cristian-Paul Bara<sup>*</sup>, <strong>Yidong Huang</strong><sup>*</sup>, Eui-In Kim, Felix Gervits, Matthew Marge, Joyce Chai</p>
           <p class="venue">Findings of EMNLP 2022</p>
           <div class="publication-links">
@@ -461,7 +483,7 @@
       
       
       
-      <article class="publication-row" aria-labelledby="publication-7">
+      <article class="publication-row" aria-labelledby="publication-8">
         
         <div class="publication-media">
           
@@ -472,7 +494,7 @@
         </div>
         
         <div class="publication-content">
-          <h3 id="publication-7"><a href="https://arxiv.org/abs/2112.10046">A-ESRGAN, Training Real-World Blind Super-Resolution with Attention U-Net Discriminators</a></h3>
+          <h3 id="publication-8"><a href="https://arxiv.org/abs/2112.10046">A-ESRGAN, Training Real-World Blind Super-Resolution with Attention U-Net Discriminators</a></h3>
           <p class="authors">Zihao Wei<sup>*</sup>, <strong>Yidong Huang</strong><sup>*</sup>, Yuang Chen, Chenhao Zheng, Jingnan Gao</p>
           <p class="venue">PRICAI 2023</p>
           <div class="publication-links">
