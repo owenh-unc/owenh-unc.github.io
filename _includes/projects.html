@@ -34,6 +34,7 @@
             {% if project.url contains 'arxiv.org' %}
               {% unless project.summary == project.url %}<a href="{{ project.url }}">Paper</a>{% endunless %}
             {% elsif project.url %}<a href="{{ project.url }}">Project page</a>{% endif %}
+            {% if project.huggingface %}<a href="{{ project.huggingface }}">Hugging Face</a>{% endif %}
           </div>
           {% if project.description %}
           <details class="publication-abstract">
